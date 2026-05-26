@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "The Answerability Framework"
+message: "If you reference this framework, please cite it as below."
+type: software
+abstract: >-
+  A public specification for measuring how AI search systems (ChatGPT, Claude,
+  Gemini, Perplexity, Grok) retrieve, trust, and cite a company across
+  buyer-intent queries. Defines the composite Answerability measure and its
+  three independent pillars — Content, Retrieval, and Trust — and the
+  binding-constraint scoring model.
+authors:
+  - name: "Answerability"
+    website: "https://answerability.ai"
+version: "1.0"
+date-released: "2026-05-01"
+url: "https://github.com/answerability/answerability-framework"
+repository-code: "https://github.com/answerability/answerability-framework"
+license: CC-BY-4.0
+keywords:
+  - generative engine optimization
+  - GEO
+  - AI search
+  - LLM citation
+  - answer engine optimization
+  - retrieval
+  - content strategy
